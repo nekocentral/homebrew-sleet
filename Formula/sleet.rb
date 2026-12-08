@@ -3,8 +3,8 @@ class Sleet < Formula
 
   desc "ServiceNow from the terminal, using your own browser session"
   homepage "https://github.com/nekocentral/Sleet"
-  url "https://github.com/nekocentral/Sleet/archive/refs/tags/v0.5.3.tar.gz"
-  sha256 "5104fcb46022fe6602ebe0290ed99b8c0f601d621f97377ac5a49321e0204aef"
+  url "https://github.com/nekocentral/Sleet/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "5defc8f67f714409dc084274b7fbf01d4a70cbd60b7fe1362ad3cd6b4fa1a112"
   license "MIT"
 
   depends_on "libyaml"
